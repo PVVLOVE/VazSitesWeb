@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VazSites | Criação de sites personalizados com entrega rápida</title>
+  <meta name="description" content="VazSites cria sites personalizados conforme seu pedido, com design profissional, entrega rápida e atendimento direto pelo Instagram." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">
+        <img src="Logo.png" alt="Logo VazSites" class="brand-logo" />
+        <span class="brand-text">VazSites</span>
+      </a>
+      <button class="language-switch" id="languageSwitch" aria-label="Mudar para inglês" type="button" data-active="pt">
+        <span class="lang-item" data-lang="pt">PT</span>
+        <span class="separator">|</span>
+        <span class="lang-item" data-lang="en">EN</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navegação principal">
+      <a href="#hero" data-i18n="nav.home">Início</a>
+      <a href="#services" data-i18n="nav.services">O que fazemos</a>
+      <a href="#benefits" data-i18n="nav.benefits">Por que escolher</a>
+      <a href="#process" data-i18n="nav.process">Como funciona</a>
+      <a href="#contact" data-i18n="nav.contact">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="hero.subtitle">Sites sob medida / entrega rápida</span>
+          <h1 data-i18n="hero.title">VazSites cria sites personalizados para sua marca</h1>
+          <p data-i18n="hero.description">Landing pages, portfólios, lojas virtuais e sites institucionais projetados conforme o seu pedido, prontos para acelerar sua presença online.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://instagram.com/vazsites" target="_blank" rel="noopener" data-i18n="hero.cta">Fale pelo Instagram</a>
+            <a class="btn btn-secondary" href="https://wa.me/5598991863313?text=Ol%C3%A1%20VazSites%20Quero%20solicitar%20meu%20or%C3%A7amento." target="_blank" rel="noopener" data-i18n="hero.cta2">WhatsApp rápido</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <p data-i18n="hero.highlight">Crie um site que combine com seu estilo, com design limpo, otimizado para mobile e pronto para publicação.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label" data-i18n="services.label">O que fazemos</p>
+          <h2 data-i18n="services.title">Sites feitos sob medida de verdade</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="info-card">
+            <h3 data-i18n="services.card1.title">Design personalizado</h3>
+            <p data-i18n="services.card1.text">Cada site é criado conforme seu pedido, identidade visual e público-alvo.</p>
+          </article>
+          <article class="info-card">
+            <h3 data-i18n="services.card2.title">Entrega ágil</h3>
+            <p data-i18n="services.card2.text">Processo direto e rápido, ideal para quem precisa lançar sua página sem demora.</p>
+          </article>
+          <article class="info-card">
+            <h3 data-i18n="services.card3.title">Suporte simples</h3>
+            <p data-i18n="services.card3.text">Acompanhamento pelo Instagram e ajustes claros durante a criação.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="benefits">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label" data-i18n="benefits.label">Por que escolher a VazSites</p>
+          <h2 data-i18n="benefits.title">Vantagens que fazem seu site funcionar</h2>
+        </div>
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <strong data-i18n="benefits.card1.title">Personalização total</strong>
+            <p data-i18n="benefits.card1.text">Layout e conteúdo entregues de acordo com o seu briefing, sem modelos genéricos.</p>
+          </article>
+          <article class="benefit-card">
+            <strong data-i18n="benefits.card2.title">Mobile-first</strong>
+            <p data-i18n="benefits.card2.text">Desenvolvimento com foco em celular, para quem acessa pelo Instagram e redes sociais.</p>
+          </article>
+          <article class="benefit-card">
+            <strong data-i18n="benefits.card3.title">Comunicação direta</strong>
+            <p data-i18n="benefits.card3.text">Contato rápido pelo Instagram com respostas claras e objetivas.</p>
+          </article>
+          <article class="benefit-card">
+            <strong data-i18n="benefits.card4.title">Entrega rápida</strong>
+            <p data-i18n="benefits.card4.text">Fluxo ágil para que seu site esteja pronto em menos tempo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="positioning">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label" data-i18n="positioning.label">Como podemos ser chamados</p>
+          <h2 data-i18n="positioning.title">Sites para quem quer presença digital profissional</h2>
+        </div>
+        <div class="positioning-list">
+          <p data-i18n="positioning.item1">Site para apresentar seu negócio com elegância.</p>
+          <p data-i18n="positioning.item2">Página de venda fácil e direta para captar clientes.</p>
+          <p data-i18n="positioning.item3">Portfólio online para mostrar seu trabalho com estilo.</p>
+          <p data-i18n="positioning.item4">Link na bio moderno para seu perfil profissional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="types">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label" data-i18n="types.label">Tipos de sites</p>
+          <h2 data-i18n="types.title">Escolha o site ideal para sua necessidade</h2>
+        </div>
+        <div class="types-grid">
+          <span data-i18n="types.item1">Landing page</span>
+          <span data-i18n="types.item2">Institucional</span>
+          <span data-i18n="types.item3">Portfólio</span>
+          <span data-i18n="types.item4">E-commerce</span>
+          <span data-i18n="types.item5">Blog</span>
+          <span data-i18n="types.item6">Link na bio</span>
+          <span data-i18n="types.item7">Reforma de site</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label" data-i18n="process.label">Como funciona</p>
+          <h2 data-i18n="process.title">Processo simples em poucos passos</h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-step">
+            <span>1</span>
+            <h3 data-i18n="process.step1.title">Briefing rápido</h3>
+            <p data-i18n="process.step1.text">Conte o que você quer e como quer apresentar a marca.</p>
+          </article>
+          <article class="process-step">
+            <span>2</span>
+            <h3 data-i18n="process.step2.title">Design inicial</h3>
+            <p data-i18n="process.step2.text">Receba a proposta visual e confirme os ajustes necessários.</p>
+          </article>
+          <article class="process-step">
+            <span>3</span>
+            <h3 data-i18n="process.step3.title">Publicação</h3>
+            <p data-i18n="process.step3.text">Seu site fica no ar com layout moderno e resposta rápida em celular.</p>
+          </article>
+          <article class="process-step">
+            <span>4</span>
+            <h3 data-i18n="process.step4.title">Apoio contínuo</h3>
+            <p data-i18n="process.step4.text">Ajustes simples e recomendações para seu conteúdo seguir crescendo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+      <div class="container cta-card">
+        <div>
+          <p class="section-label" data-i18n="finalCta.label">Vamos criar seu site?</p>
+          <h2 data-i18n="finalCta.title">Converse direto pelo Instagram ou WhatsApp</h2>
+          <p data-i18n="finalCta.text">Pronto para uma presença online mais profissional e rápida. Resposta ágil e proposta clara.</p>
+        </div>
+        <a class="btn btn-primary btn-large" href="https://instagram.com/vazsites" target="_blank" rel="noopener" data-i18n="finalCta.button">Entrar em contato</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="Logo.png" alt="Logo VazSites" class="footer-logo" />
+        <div>
+          <strong>VazSites</strong>
+          <span data-i18n="footer.copy">© <span id="year"></span> VazSites. Instagram: @vazsites</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://instagram.com/vazsites" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
